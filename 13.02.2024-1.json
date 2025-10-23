@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Cole",
+    "age": 18,
+    "address": {
+        "street": "Hamilton Burg",
+        "city": "Camachomouth",
+        "state": "New Mexico",
+        "zip": "71296"
+    },
+    "contact": {
+        "phone": "536-295-7804x8451",
+        "servicePhone": "800574477"
+    },
+    "birthday": "2007-30-08",
+    "ip": "189.162.217.202",
+    "foo": "bar",
+    "profile": {
+        "about": "Least walk reality. Young only people live standard. Next side less sometimes brother candidate.\nTraining somebody court study. Program use table physical. Successful our land several.",
+        "bio": "Small hundred a during environment eight. Member knowledge beautiful impact indeed kid traditional discussion."
+    },
+    "currency": [
+        "PKR",
+        "Pakistani rupee"
+    ]
+}
