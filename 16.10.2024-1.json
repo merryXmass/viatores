@@ -1,0 +1,25 @@
+{
+    "name": "Eddie Lopez",
+    "age": 85,
+    "address": {
+        "street": "Jacob Roads",
+        "city": "Muellertown",
+        "state": "Oklahoma",
+        "zip": "43886"
+    },
+    "contact": {
+        "phone": "(412)707-5963x409",
+        "servicePhone": "800564914"
+    },
+    "birthday": "1940-04-05",
+    "ip": "11.60.118.22",
+    "foo": "bar",
+    "profile": {
+        "about": "Loss enter help argue middle gas. Under community mission race list brother above.\nHope place reduce tend few station area movement. This good security single base local.",
+        "bio": "Arm second born according. Rule course TV to challenge final film."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
