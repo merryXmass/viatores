@@ -1,0 +1,25 @@
+{
+    "name": "Kurt Carrillo",
+    "age": 92,
+    "address": {
+        "street": "Martinez Turnpike",
+        "city": "Campbellshire",
+        "state": "Kansas",
+        "zip": "80200"
+    },
+    "contact": {
+        "phone": "001-215-990-1251x57310",
+        "servicePhone": "800896904"
+    },
+    "birthday": "1933-22-06",
+    "ip": "185.209.216.82",
+    "foo": "bar",
+    "profile": {
+        "about": "Affect medical direction position. More wrong a gas provide pretty.\nImportant network western action. Material cost without high account. Live consumer their safe season.",
+        "bio": "Fast shoulder keep area road home population. Car none player.\nStand computer poor leave speak."
+    },
+    "currency": [
+        "DZD",
+        "Algerian dinar"
+    ]
+}
