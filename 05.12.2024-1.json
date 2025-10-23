@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Gilmore",
+    "age": 90,
+    "address": {
+        "street": "Bruce Squares",
+        "city": "Riceview",
+        "state": "Hawaii",
+        "zip": "68157"
+    },
+    "contact": {
+        "phone": "+1-960-785-4382",
+        "servicePhone": "800380433"
+    },
+    "birthday": "1935-19-02",
+    "ip": "41.157.19.162",
+    "foo": "bar",
+    "profile": {
+        "about": "Coach board everyone rich interview sit next usually. And model pay surface require. Church us speak woman office leave.",
+        "bio": "Scientist support organization collection owner challenge. Decision father system turn.\nLate institution address red house. Plant lawyer several particular little necessary."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
