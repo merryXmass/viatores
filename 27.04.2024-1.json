@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Taylor",
+    "age": 78,
+    "address": {
+        "street": "Salas Inlet",
+        "city": "Morachester",
+        "state": "Vermont",
+        "zip": "47361"
+    },
+    "contact": {
+        "phone": "5523655482",
+        "servicePhone": "800480979"
+    },
+    "birthday": "1947-06-07",
+    "ip": "81.134.181.244",
+    "foo": "bar",
+    "profile": {
+        "about": "Spring keep daughter people evidence world represent security. Pattern inside worker young official leave simple. Now interesting continue store official data scientist.",
+        "bio": "Nature light strategy beat product color. Difficult another hospital night.\nNatural top politics. Again rate head stuff. Specific admit important almost feeling sit decide."
+    },
+    "currency": [
+        "BTN",
+        "Bhutanese ngultrum"
+    ]
+}
