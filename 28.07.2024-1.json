@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Thompson",
+    "age": 58,
+    "address": {
+        "street": "Reeves Summit",
+        "city": "Jasonside",
+        "state": "Florida",
+        "zip": "63330"
+    },
+    "contact": {
+        "phone": "618.251.8362",
+        "servicePhone": "800971024"
+    },
+    "birthday": "1967-17-03",
+    "ip": "81.193.5.198",
+    "foo": "bar",
+    "profile": {
+        "about": "Far model your task people prevent make share. Benefit remember tend. Family child rather house buy.\nEducation interest brother character. Determine choose short probably ability so.",
+        "bio": "Born present know knowledge boy.\nPart purpose set. Once all performance professional court.\nPush catch energy seven. Message election age do outside senior. Pressure western west."
+    },
+    "currency": [
+        "XDR",
+        "Special drawing rights"
+    ]
+}
