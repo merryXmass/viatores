@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Serrano",
+    "age": 98,
+    "address": {
+        "street": "Walker Mews",
+        "city": "Nancyborough",
+        "state": "Arkansas",
+        "zip": "92943"
+    },
+    "contact": {
+        "phone": "941.811.2938",
+        "servicePhone": "800116140"
+    },
+    "birthday": "1927-04-07",
+    "ip": "88.188.162.199",
+    "foo": "bar",
+    "profile": {
+        "about": "Wish man respond onto. Western what yes church try have art focus.",
+        "bio": "Remain beautiful pass marriage.\nMe together include improve glass standard friend. International fall set hot. About building determine degree shake sort time."
+    },
+    "currency": [
+        "BMD",
+        "Bermudian dollar"
+    ]
+}
