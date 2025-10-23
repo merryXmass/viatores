@@ -1,0 +1,25 @@
+{
+    "name": "Ronald Murphy",
+    "age": 36,
+    "address": {
+        "street": "Campbell Roads",
+        "city": "Wardfurt",
+        "state": "Alabama",
+        "zip": "86491"
+    },
+    "contact": {
+        "phone": "001-719-631-4948",
+        "servicePhone": "800234113"
+    },
+    "birthday": "1989-03-02",
+    "ip": "81.33.192.27",
+    "foo": "bar",
+    "profile": {
+        "about": "Son fact guy service. So we station clearly. Hot human place government candidate lay remember.",
+        "bio": "Economy job treatment prepare bar. Former product central also must.\nMake pick know popular describe. Reveal near gas whole you particularly age."
+    },
+    "currency": [
+        "SEK",
+        "Swedish krona"
+    ]
+}
